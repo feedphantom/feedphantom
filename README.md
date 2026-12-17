@@ -19,6 +19,7 @@ I build practical tools for threat intelligence, OSINT research, Windows/Sysmon 
 - **[InfoHunter](https://github.com/feedphantom/InfoHunter)** — Research domains, email addresses, usernames, IP reputation, and public exposure; warns when an indicator already appeared in another Hunter case.
 - **[WatchHunter](https://github.com/feedphantom/WatchHunter)** — Monitor public advisories and threat-intelligence feeds with watchlist priorities, relevance scoring, and cross-source grouping.
 - **[DetectionHunter](https://github.com/feedphantom/DetectionHunter)** — Triage Windows and Sysmon exports with exact IoC matching, explainable ATT&CK hypotheses, and Sigma rules drafted from findings.
+- **[ReverseHunter](https://github.com/feedphantom/ReverseHunter)** — Static PE/ELF triage with packer/XOR leads, Capstone disassembly, ATT&CK capability leads, sandbox/Volatility ingest, and sample comparison; never executes the sample.
 - **[CaseHunter](https://github.com/feedphantom/CaseHunter)** — Manage investigation cases, evidence, and timelines, and export printable case reports.
 
 ## `cat ~/toolbox`
